@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-04T19:00:17Z",
+ "generated": "2026-12-05T01:45:37Z",
  "current": "1zJPoPCUm11AZ5B74pzmaZKGNSUqU7onIIRQSzIxDkq8",
  "sheets": [
   {
    "id": "1zJPoPCUm11AZ5B74pzmaZKGNSUqU7onIIRQSzIxDkq8",
    "from": "seed",
    "discoveredAt": "",
-   "lastReadAt": "2026-12-04T19:00:17Z",
-   "rows": 903,
-   "newestPosted": "2026-12-03",
+   "lastReadAt": "2026-12-05T01:45:37Z",
+   "rows": 909,
+   "newestPosted": "2026-12-04",
    "tabs": [
     "2025 Jobs",
     "2025 NTT/PD",
@@ -18,10 +18,10 @@
   }
  ],
  "staleness": {
-  "lastCheckedAt": "2026-12-04T19:00:17Z",
+  "lastCheckedAt": "2026-12-05T01:45:37Z",
   "lastWarnedAt": "",
   "lastReason": "",
-  "newestPosted": "2026-12-03"
+  "newestPosted": "2026-12-04"
  },
  "note": "Written by _scraper/sync-jobmarket-sheet.mjs. Committed so the chain of workbooks survives a runner that keeps nothing between runs; edit only to point the sync at a different starting workbook."
 }
