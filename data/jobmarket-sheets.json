@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-11T01:59:08Z",
+ "generated": "2026-12-11T18:02:16Z",
  "current": "1zJPoPCUm11AZ5B74pzmaZKGNSUqU7onIIRQSzIxDkq8",
  "sheets": [
   {
    "id": "1zJPoPCUm11AZ5B74pzmaZKGNSUqU7onIIRQSzIxDkq8",
    "from": "seed",
    "discoveredAt": "",
-   "lastReadAt": "2026-12-11T01:59:08Z",
-   "rows": 937,
+   "lastReadAt": "2026-12-11T18:02:16Z",
+   "rows": 938,
    "newestPosted": "2026-12-10",
    "tabs": [
     "2025 Jobs",
@@ -18,7 +18,7 @@
   }
  ],
  "staleness": {
-  "lastCheckedAt": "2026-12-11T01:59:08Z",
+  "lastCheckedAt": "2026-12-11T18:02:16Z",
   "lastWarnedAt": "",
   "lastReason": "",
   "newestPosted": "2026-12-10"
